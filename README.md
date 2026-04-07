@@ -1,25 +1,45 @@
-![header](https://capsule-render.vercel.app/api?type=waving&color=auto&height=300&section=header&text=Hi%20I'm%20Leandro&fontSize=90&fontColor=fff)
+# Leandro Taddeo
 
-<div align="center">
-  <br>
-  <h3 align="center">My Skills</h3>
-  <br>
-  <div display="flex" flex-direction="row">
-    <a href="https://www.w3.org/html/" target="_blank">
-      <img alt="HTML5" width="40px" src="https://www.vectorlogo.zone/logos/w3_html5/w3_html5-icon.svg"/>
-    </a>
-    <a href="https://www.w3schools.com/css/" target="_blank">
-      <img alt="CSS3" width="40px" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg"/>
-    </a>
-    <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank">
-      <img alt="Javascript" width="40px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Unofficial_JavaScript_logo_2.svg/1200px-Unofficial_JavaScript_logo_2.svg.png"/>
-    </a>
-    <a href="https://vuejs.org/" target="_blank">
-      <img alt="Vue.js" width="40px" src="https://upload.wikimedia.org/wikipedia/commons/9/95/Vue.js_Logo_2.svg"/>
-    </a>
-  </div>
-  <br>
-  <br>
-  <br>
-  <p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=LeandroCTaddeo&show_icons=true&locale=en&layout=compact" alt="LeandroCTaddeo" /></p>
-</div>
+## Cybersecurity
+
+Soy Analista de Sistemas, actualmente enfocado en desarrollar habilidades prácticas en ciberseguridad.
+
+---
+## Proyectos de ciberseguridad
+
+### Port Scanner TCP
+Escáner de puertos desarrollado en Python que permite identificar servicios expuestos en una dirección IP mediante conexiones TCP.
+
+- Detección de puertos abiertos/cerrados
+- Uso de sockets y protocolo TCP
+- Simulación de técnicas básicas de reconocimiento
+
+Repositorio:  
+https://github.com/LeandroCTaddeo/Escaner-de-puertos.git
+
+---
+
+### Generador de Contraseñas Seguras
+Herramienta en Python para la generación de contraseñas robustas mediante combinaciones aleatorias de caracteres.
+
+- Uso de múltiples tipos de caracteres
+- Enfoque en buenas prácticas de seguridad
+- Generación de credenciales con mayor seguridad
+
+Repositorio:  
+https://github.com/LeandroCTaddeo/Generador-de-contrase-as-seguras.git
+
+---
+
+### SHA-256 Hash Cracker (Dictionary Attack)
+Herramienta que permite realizar ataques de diccionario sobre hashes SHA-256 para recuperar contraseñas.
+
+- Validación de hash ingresado
+- Comparación contra diccionario
+- Implementación de hashing con hashlib
+- Simulación de técnicas de password cracking
+
+Repositorio:  
+https://github.com/LeandroCTaddeo/Descifrador-de-hash.git
+
+---
