@@ -8,7 +8,7 @@ Soy Analista de Sistemas, actualmente enfocado en desarrollar habilidades práct
 ## Proyectos de ciberseguridad
 
 ### Port Scanner TCP
-Escáner de puertos desarrollado en Python que permite identificar servicios expuestos en una dirección IP mediante conexiones TCP.
+Escáner de puertos desarrollado en Python que permite identificar puertos abiertos en una dirección IP mediante conexiones TCP.
 
 - Detección de puertos abiertos/cerrados
 - Uso de sockets y protocolo TCP
