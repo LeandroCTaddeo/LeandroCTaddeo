@@ -1,45 +1,33 @@
 # Leandro Taddeo
 
-## Cybersecurity
+**Analista de Sistemas · Ciberseguridad · Operaciones SOC**
 
-Soy Analista de Sistemas, actualmente enfocado en desarrollar habilidades prácticas en ciberseguridad.
+[![Portfolio](https://img.shields.io/badge/Portfolio-8A3528?style=for-the-badge)](https://leandroctaddeo.github.io/Portfolio_Leandro_Taddeo/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-24547B?style=for-the-badge)](https://www.linkedin.com/in/leandro-taddeo-48676520a/)
 
----
-## Proyectos de ciberseguridad
+Tengo experiencia en ciberseguridad en **Banco Nación** y **Red Link**, con foco en el monitoreo, la investigación y la gestión de incidentes de seguridad en entornos financieros. Me interesa la protección de infraestructuras críticas y la mejora continua de los controles de seguridad.
 
-### Port Scanner TCP
-Escáner de puertos desarrollado en Python que permite identificar puertos abiertos en una dirección IP mediante conexiones TCP.
+## Proyectos destacados
 
-- Detección de puertos abiertos/cerrados
-- Uso de sockets y protocolo TCP
-- Simulación de técnicas básicas de reconocimiento
+| Proyecto | Qué documenta |
+| --- | --- |
+| [Laboratorio SOC con Wazuh](https://github.com/LeandroCTaddeo/soc-wazuh-detection-lab) | Prácticas de detección en un entorno de laboratorio. |
+| [Investigaciones de phishing](https://github.com/LeandroCTaddeo/Tryhackme-SOC-Phishing-Investigations) | Investigación de alertas de phishing con Splunk en un SOC de TryHackMe. |
+| [Laboratorio de monitoreo IoT](https://github.com/LeandroCTaddeo/grafana-influxdb-iot-lab) | Observabilidad con Grafana e InfluxDB. |
+| [Laboratorios de ciberseguridad](https://github.com/LeandroCTaddeo/cybersecurity-labs) | Colección de prácticas de ciberseguridad. |
+| [Nexo](https://leandroctaddeo.github.io/Mi_Web_Nexo/) | Sitio de una herramienta para registrar, priorizar y seguir incidentes industriales. |
 
-Repositorio:  
-https://github.com/LeandroCTaddeo/Escaner-de-puertos.git
+<details>
+<summary>Ver prácticas en Python</summary>
 
----
+- [Generador de contraseñas seguras](https://github.com/LeandroCTaddeo/Generador-de-contrase-as-seguras)
+- [Escáner TCP](https://github.com/LeandroCTaddeo/Escaner-de-puertos)
+- [Práctica de hashes SHA-256](https://github.com/LeandroCTaddeo/Descifrador-de-hash)
 
-### Generador de Contraseñas Seguras
-Herramienta en Python para la generación de contraseñas robustas mediante combinaciones aleatorias de caracteres.
+</details>
 
-- Uso de múltiples tipos de caracteres
-- Enfoque en buenas prácticas de seguridad
-- Generación de credenciales con mayor seguridad
+## Áreas y herramientas
 
-Repositorio:  
-https://github.com/LeandroCTaddeo/Generador-de-contrase-as-seguras.git
+`Linux` · `Redes` · `SIEM` · `Wazuh` · `Splunk` · `Python` · `Grafana` · `InfluxDB`
 
----
-
-### SHA-256 Hash Cracker (Dictionary Attack)
-Herramienta que permite realizar ataques de diccionario sobre hashes SHA-256 para recuperar contraseñas.
-
-- Validación de hash ingresado
-- Comparación contra diccionario
-- Implementación de hashing con hashlib
-- Simulación de técnicas de password cracking
-
-Repositorio:  
-https://github.com/LeandroCTaddeo/Descifrador-de-hash.git
-
----
+Análisis de vulnerabilidades, gestión de riesgos y respuesta a incidentes.
